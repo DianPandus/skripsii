@@ -1,0 +1,13 @@
+Feature,Importance
+GRDP_rolling_mean_2,0.39579636
+GRDP_rolling_std_2,0.21631563
+UNEM,0.07988195
+INT,0.051424578
+ICT,0.048136853
+Human_capital_index,0.04761119
+ICT_development_index,0.04167595
+INT_rolling_mean_2,0.030833114
+INT_per_capita,0.02550941
+EDU_INT_ratio,0.024476085
+ICT_rolling_mean_2,0.021780279
+ICT_MOBP_ratio,0.016558584

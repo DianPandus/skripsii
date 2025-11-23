@@ -1,0 +1,13 @@
+Feature,Importance
+GRDP_rolling_mean_2,0.3751272
+Tahun,0.18413162
+ICT,0.12975413
+UNEM_rolling_mean_2,0.083710834
+Year_trend,0.077427715
+GRDP_rolling_std_2,0.054272674
+UNEM,0.045545828
+ICT_rolling_mean_2,0.014112399
+ICT_MOBP_ratio,0.0126781855
+UNEM_INEM_ratio,0.01264746
+Province_encoded,0.010592046
+Year_squared,0.0
